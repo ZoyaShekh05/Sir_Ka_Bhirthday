@@ -1,8 +1,10 @@
+
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/sir-ka-bhirthday",
+  base: "/Sir_Ka_Birthday/",
 });
+
 
